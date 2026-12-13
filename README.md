@@ -84,18 +84,18 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Highlights
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muhammadbilal1010&theme=flat&column=6" alt="GitHub trophies" />
+  <img src="https://img.shields.io/badge/Final_Year_Project-Wind_Power_Forecasting-0f766e?style=for-the-badge" alt="Final Year Project" />
+  <img src="https://img.shields.io/badge/AI%2FML_Hybrid_Model-WAsP-115e59?style=for-the-badge" alt="AI ML WAsP" />
+  <img src="https://img.shields.io/badge/10_ML_Projects-Public_Repos-134e4a?style=for-the-badge" alt="10 ML Projects" />
 </p>
 
----
-
-## 📈 Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadbilal1010&theme=react-dark&hide_border=true" alt="Contribution activity graph" />
+  <img src="https://img.shields.io/badge/Android-Kotlin_%26_Java-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Embedded-Arduino_%26_ESP32-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Embedded" />
+  <img src="https://img.shields.io/badge/Automation-PLC_%26_HMI-0f766e?style=for-the-badge" alt="Automation" />
 </p>
 
 ---
