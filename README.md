@@ -1,6 +1,6 @@
 <!-- Profile banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f766e&height=220&section=header&text=Muhammad%20Bilal&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20AI%2FML%20%26%20Renewable%20Energy&descSize=20&descAlignY=58" alt="Muhammad Bilal" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f766e&height=220&section=header&text=Muhammad%20Bilal&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20and%20AI%20for%20Renewable%20Energy&descSize=20&descAlignY=58" alt="Muhammad Bilal" />
 </p>
 
 <!-- Typing animation -->
@@ -87,7 +87,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muhammadbilal1010&theme=tokyonight&no-frame=true&margin-w=15&column=7" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=muhammadbilal1010&theme=flat&column=6" alt="GitHub trophies" />
 </p>
 
 ---
@@ -95,7 +95,7 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadbilal1010&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadbilal1010&theme=react-dark&hide_border=true" alt="Contribution activity graph" />
 </p>
 
 ---
