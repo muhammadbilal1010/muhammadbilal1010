@@ -64,11 +64,19 @@
 ![HMI](https://img.shields.io/badge/HMI-134E4A?style=for-the-badge&logoColor=white)
 ![IoT](https://img.shields.io/badge/IoT-0F766E?style=for-the-badge&logoColor=white)
 
+### Wind Energy & Engineering Tools
+![WAsP 12.10](https://img.shields.io/badge/WAsP_12.10-0F766E?style=for-the-badge&logoColor=white)
+![WAsP Climate Analyst](https://img.shields.io/badge/WAsP_Climate_Analyst-115E59?style=for-the-badge&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)
+![SCADA Data Analysis](https://img.shields.io/badge/SCADA_Data_Analysis-134E4A?style=for-the-badge&logoColor=white)
+
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![WAsP](https://img.shields.io/badge/WAsP-0F766E?style=for-the-badge&logoColor=white)
-![QGIS](https://img.shields.io/badge/WAsP-0F766E?style=for-the-badge&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ---
 
