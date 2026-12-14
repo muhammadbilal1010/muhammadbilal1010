@@ -107,7 +107,7 @@
 | Project | What it is | Verified result | Link |
 |---|---|---|---|
 | 🏭 **WPF Phase I — WAsP Baseline** | Microscale WAsP physical baseline for the 49.3 MW AEPL wind farm, Jhimpir — QGIS terrain/roughness maps, 29 GE 1.7-103 turbines, 60×26 power lookup table, SCADA validation | R² **0.9671**, MAE **2.2514 MW**, RMSE **2.9246 MW** | [Repository](https://github.com/muhammadbilal1010/WPF-Phase-I-WAsP-Baseline) |
-| 🌬️ **WPF Using Random Forest and XGBoost** | Wind Power Forecasting with ensemble regression models on turbine data | XGBoost R² **0.996892**, RMSE **27.36** | [Repository](https://github.com/muhammadbilal1010/WIND-POWER-FORECATING) |
+| 🌬️ **WPF Using Random Forest and XGBoost** | Wind Power Forecasting with ensemble regression models on turbine data | XGBoost R² **0.996892**, RMSE **27.36** | [Repository](https://github.com/muhammadbilal1010/WPF-using-XGboost-randomForest) |
 | 📐 **WPF Using Regression Models on MATLAB** | Linear, Polynomial, Ridge, Lasso and Elastic Net regression on a 108,000-sample dataset | Ridge R² **0.94415**, RMSE **3.7939 kW** | [Repository](https://github.com/muhammadbilal1010/WPF-Using-Regression-Models-on-MATLAB) |
 | 🧭 **WPF Using Frequency-Time Routing** | RouteTS frequency-time routing in MATLAB — RevIN, FFT amplitude routing, lookback 336, horizons 96/192/336/720 | Average test MSE **0.5380**, MAE **0.5218** | [Repository](https://github.com/muhammadbilal1010/WPF-using-FrequencyTimeRouting) |
 | 📊 **WPF — RouteTS and Other Baseline Models** | RouteTS vs Linear, NLinear, DLinear, FITS and compact Autoformer on ETTh1, lookback/horizon 96 | RouteTS (K=3) best: MSE **10.3613** all channels, **7.8627** OT | [Repository](https://github.com/muhammadbilal1010/WPF-ROUTE-TS-and-other-baseline-models) |
