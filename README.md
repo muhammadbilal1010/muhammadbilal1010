@@ -165,6 +165,11 @@ Real-time **128×128 grayscale 3×3 convolution (box blur)** implemented entirel
 - 🖥️ **VGA controller from scratch** — 640×480 @ 60 Hz timing, sync generation and centred image display in RGB 3-3-2
 - 📊 **247 occupied slices (5%)**, 11 RAMB16s (55%), 1 hardware multiplier — verified on hardware, with synthesis, timing and utilisation reports in the repository
 
+### [Digital System Design — 12 FPGA Labs](https://github.com/muhammadbilal1010/Digital-System-Design-FPGA-Labs)
+*Verilog · ModelSim · Xilinx ISE · Nexys2 Spartan-3E*
+
+A complete lab series, each lab with its own code, report and screenshots: ripple-carry and carry-lookahead adders, **Booth multiplier**, four-digit counter, PmodCLP LCD, block ROM/RAM, switch debouncer, **PS/2 keyboard**, vending-machine FSM, **VGA interfacing** and **UART**.
+
 ---
 
 ## 🎓 Education
