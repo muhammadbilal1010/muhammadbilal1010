@@ -129,6 +129,23 @@
 
 ---
 
+## 💼 Experience
+
+### Industrial Automation Intern — PAEC Foundation Hydel Power Plant
+*1 July – 31 August 2025 · 9 weeks, 360 hours · Electrical and Computer Engineering Department*
+
+Four hydel units, about 9.0 MW combined, connected to the PAEC grid station 11 kV bus bar.
+
+- 🏗️ **Overhead crane PLC automation** — complete ladder-logic program in Siemens STEP 7-Micro/WIN (MAIN OB1 + four motion subroutines, timer-staged outputs, safety interlocks) and its electrical drawing
+- 🖥️ **HMI design** — Weintek MT8071iP operator interface in EasyBuilder Pro, integrated with the PLC logic and validated by simulation
+- 📡 **Inter-plant wireless networking** — TP-Link Pharos CPE610 point-to-point link between FHPP-1/2 and FHPP-3/4, configured and troubleshot layer by layer using the OSI model
+- 🗄️ **Database and store inventory system** — plant records, vouchers, suppliers and ledger queries
+- ⚡ **SCADA and control room** — real-time plant monitoring and operations
+
+📁 Full work, screenshots and the crane PLC program: **[PAEC-Hydel-Internship-PLC-SCADA](https://github.com/muhammadbilal1010/PAEC-Hydel-Internship-PLC-SCADA)**
+
+---
+
 ## 🎓 Education
 
 **Bachelors in Computer Engineering** — COMSATS University  
