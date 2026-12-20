@@ -64,6 +64,13 @@
 ![HMI](https://img.shields.io/badge/HMI-134E4A?style=for-the-badge&logoColor=white)
 ![IoT](https://img.shields.io/badge/IoT-0F766E?style=for-the-badge&logoColor=white)
 
+### FPGA & Digital Design
+![Verilog](https://img.shields.io/badge/Verilog-B91C1C?style=for-the-badge&logoColor=white)
+![Xilinx ISE](https://img.shields.io/badge/Xilinx_ISE-E01F26?style=for-the-badge&logoColor=white)
+![Spartan-3E](https://img.shields.io/badge/Spartan--3E-7F1D1D?style=for-the-badge&logoColor=white)
+![FPGA](https://img.shields.io/badge/FPGA-991B1B?style=for-the-badge&logoColor=white)
+![VGA](https://img.shields.io/badge/VGA_Interface-450A0A?style=for-the-badge&logoColor=white)
+
 ### Wind Energy & Engineering Tools
 ![WAsP 12.10](https://img.shields.io/badge/WAsP_12.10-0F766E?style=for-the-badge&logoColor=white)
 ![WAsP Climate Analyst](https://img.shields.io/badge/WAsP_Climate_Analyst-115E59?style=for-the-badge&logoColor=white)
@@ -143,6 +150,20 @@ Four hydel units, about 9.0 MW combined, connected to the PAEC grid station 11 k
 - ⚡ **SCADA and control room** — real-time plant monitoring and operations
 
 📁 Full work, screenshots and the crane PLC program: **[PAEC-Hydel-Internship-PLC-SCADA](https://github.com/muhammadbilal1010/PAEC-Hydel-Internship-PLC-SCADA)**
+
+---
+
+## 🔌 FPGA & Digital Design
+
+### [FPGA Pipelined Image Processing](https://github.com/muhammadbilal1010/FPGA-Pipelined-Image-Processing)
+*Verilog · Xilinx Spartan-3E (xc3s500e) · Xilinx ISE · Digital System Design*
+
+Real-time **128×128 grayscale 3×3 convolution (box blur)** implemented entirely in hardware — no processor, one pixel per clock.
+
+- 🧠 **BRAM streaming datapath** — input image in block RAM, two 128-byte line buffers and a 3×3 sliding-window register array, so each pixel is read once and reused nine times
+- ⚙️ **Pipelined convolution engine** — registered BRAM read, window shift, combinational 12-bit adder tree, fixed-point scaling `(sum × 28) >> 8` instead of a divider, registered write-back; raster counters instead of an FSM
+- 🖥️ **VGA controller from scratch** — 640×480 @ 60 Hz timing, sync generation and centred image display in RGB 3-3-2
+- 📊 **247 occupied slices (5%)**, 11 RAMB16s (55%), 1 hardware multiplier — verified on hardware, with synthesis, timing and utilisation reports in the repository
 
 ---
 
