@@ -174,8 +174,8 @@ A complete lab series, each lab with its own code, report and screenshots: rippl
 
 ## 🎓 Education
 
-**Bachelors in Computer Engineering** — COMSATS University  
-Final year · Final Year Project: Wind Power Forecasting (AI/ML + WAsP hybrid model)
+**Bachelors in Computer Engineering** — COMSATS University Islamabad  
+Final year · Expected June 2027 · Final Year Project: Wind Power Forecasting (AI/ML + WAsP hybrid model)
 
 ---
 
@@ -183,6 +183,7 @@ Final year · Final Year Project: Wind Power Forecasting (AI/ML + WAsP hybrid mo
 
 <p align="left">
   <a href="https://github.com/muhammadbilal1010"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-bilal-0998b9427"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 *Open to learning, collaboration and opportunities in AI/ML, renewable energy, Android development, embedded systems and industrial automation.*
