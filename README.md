@@ -221,6 +221,11 @@ A complete music player built and implemented in hardware, with a custom **115×
 
 Autonomous line following robot: per-sensor calibration, weighted-average line error and **PID motor control (KP 30, KD 20)** driving two DC motors through an L298N, with ultrasonic obstacle sensing, a flame sensor and a relay-driven fan for a fire-rescue mission concept.
 
+### [Sumo Robot](https://github.com/muhammadbilal1010/Sumo-Robot)
+*Arduino UNO · L298N · GA25-370 geared motors · differential drive*
+
+Two-wheel differential-drive sumo robot designed in AutoCAD/EasyEDA during the CAD labs, then physically built: GA25-370 6 V 280 RPM geared motors and blue traction wheels in an MDF box body with a front blade, driven through an L298N — build photos and demo video in the repository.
+
 ### [5V Voltage Regulator](https://github.com/muhammadbilal1010/5V-Voltage-Regulator)
 *Bridge rectifier · 5.6 V zener reference · 2N2222 emitter follower · Proteus · etched PCB*
 
